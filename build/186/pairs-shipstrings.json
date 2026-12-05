@@ -1,0 +1,16 @@
+{
+  "base_md5": "634ad9868a34f8640bb49daabea4e086",
+  "new_md5": "1444585ecce087bfc07b7bf9afd6f94b",
+  "pairs": [
+    {
+      "site": "button title (defSceneBtn)",
+      "old": "title=\"Load the default 28-object scene\"",
+      "new": "title=\"Load the default 55-object scene\""
+    },
+    {
+      "site": "doc-sim prose (Reset sentence)",
+      "old": "Reset restores the default 28-object layout.",
+      "new": "Reset restores the default 55-object layout."
+    }
+  ]
+}

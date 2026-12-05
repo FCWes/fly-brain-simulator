@@ -1,0 +1,15 @@
+# Builds ship via GitHub Releases, never in git history
+*.html
+
+# Check / probe outputs
+*.out
+*.log
+*.png
+profile/
+
+# Local state and scratch
+.env
+*.bak
+__pycache__/
+node_modules/
+.DS_Store
